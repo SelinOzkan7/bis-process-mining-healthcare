@@ -54,7 +54,7 @@ Open Brazilian_Healthcare_Process_Mining_Notebook.ipynb in Jupyter Notebook or G
 Place the UpFLux Brazilian Healthcare event log dataset in the expected data path and run the cells sequentially.
 
 Author
-Selin Özkan — Exchange Student in Computer Science, Università degli Studi di Milano (Home Institution: Hacettepe University, Computer Engineering)
+Selin Ozkan - V13840 — Exchange Student in Computer Science, Università degli Studi di Milano (Home Institution: Hacettepe University, Computer Engineering)
 
 
 ---
